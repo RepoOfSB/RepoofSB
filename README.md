@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi 👋 I'm Sattyaban Bari
 
-<!--
-**RepoofSB/RepoofSB** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Diploma CSE Student  
+💻 Learning Java, Python & Web Development  
+🚀 Interested in App & Software Development  
+📍 Jamshedpur, Jharkhand, India  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Skills
+- Java
+- Python
+- HTML & CSS
+- Git & GitHub
+
+---
+
+## 📌 Current Goals
+- Build projects
+- Improve coding skills
+- Get internships
+
+---
+
+## 📫 Contact
+📧 sattyabanbari437@gmail.com
+
+---
+
+⭐ Welcome to RepoofSB
