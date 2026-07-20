@@ -11,7 +11,6 @@
 - Java
 - Python
 - HTML & CSS
-- Git & GitHub
 
 ---
 
