@@ -1,4 +1,4 @@
-# Hi 👋 I'm Sattyaban Bari
+# Hey I'm Sattyaban Bari
 
 🎓 Diploma CSE Student  
 💻 Learning Java, Python & Web Development  
